@@ -1,0 +1,46 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="288"
+    android:viewportHeight="288">
+  <group>
+    <!-- 
+      Splash Screen Safe Zone is a circle of ~192dp diameter in the center.
+      Total width of text is approx 245 units.
+      To fit 245 units into 190 units (safe zone with padding), Scale approx 0.7.
+      Previous scale 0.9 was too large.
+      Using Pivot to center scaling.
+    -->
+    <group 
+        android:pivotX="144" 
+        android:pivotY="144" 
+        android:scaleX="0.65" 
+        android:scaleY="0.65">
+        
+        <!-- T -->
+        <path android:fillColor="#FFFFFF" android:pathData="M30,120 L70,120 L70,130 L55,130 L55,170 L45,170 L45,130 L30,130 Z" />
+        
+        <!-- r -->
+        <path android:fillColor="#FFFFFF" android:pathData="M75,140 L85,140 L85,145 Q90,140 95,142 L92,152 Q88,148 85,152 L85,170 L75,170 Z" />
+        
+        <!-- a -->
+        <path android:fillColor="#FFFFFF" android:pathData="M100,155 Q100,140 112,140 L120,140 L120,170 L112,170 L112,165 Q110,170 105,170 Q100,170 100,155 Z M108,155 Q108,162 112,162 L112,148 L112,148 Q108,148 108,155 Z" />
+        
+        <!-- v -->
+        <path android:fillColor="#FFFFFF" android:pathData="M125,140 L135,140 L140,160 L145,140 L155,140 L145,170 L135,170 Z" />
+        
+        <!-- e -->
+        <path android:fillColor="#FFFFFF" android:pathData="M160,155 Q160,140 172,140 Q185,140 185,152 L185,158 L168,158 Q168,163 172,163 Q178,163 178,158 L185,160 Q182,170 172,170 Q160,170 160,155 Z M168,150 L177,150 Q177,146 172,146 Q168,146 168,150 Z" />
+        
+        <!-- n -->
+        <path android:fillColor="#FFFFFF" android:pathData="M190,140 L200,140 L200,145 Q205,140 210,140 Q218,140 218,150 L218,170 L208,170 L208,152 Q208,148 205,148 Q200,148 200,152 L200,170 L190,170 Z" />
+        
+        <!-- o -->
+        <path android:fillColor="#FFFFFF" android:pathData="M225,155 Q225,140 237,140 Q250,140 250,155 Q250,170 237,170 Q225,170 225,155 Z M233,155 Q233,163 237,163 Q242,163 242,155 Q242,147 237,147 Q233,147 233,155 Z" />
+        
+        <!-- r -->
+        <path android:fillColor="#FFFFFF" android:pathData="M255,140 L265,140 L265,145 Q270,140 275,142 L272,152 Q268,148 265,152 L265,170 L255,170 Z" />
+        
+    </group>
+  </group>
+</vector>
